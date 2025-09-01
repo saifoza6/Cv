@@ -149,13 +149,13 @@
                                         title="Proxy IPs Source" target="_blank" rel="noopener noreferrer">
                                         <span class="material-symbols-rounded">open_in_new</span>
                                     </a>
-                                    <button type="button" id="refreshProxyIPs" class="scanner" title="Refresh Proxy IPs" onclick="loadProxyIPs()" style="padding: 6px; min-width: auto; height: 38px; display: inline-flex; align-items: center; justify-content: center;">
-                                        <span class="material-symbols-rounded" style="font-size: 18px;">autorenew</span>
+                                    <button type="button" id="refreshProxyIPs" class="scanner" title="Refresh Proxy IPs" onclick="loadProxyIPs()">
+                                        <i class="fa fa-refresh fa-2x refresh-my-ip" aria-hidden="true"></i>
                                     </button>
                                 </label>
                                 <div>
-                                    <select id="proxyIPsSelect" name="proxyIPsSelect" style="width: 100%; margin-bottom: 8px; display: none; height: 40px; padding: 6px 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; font-family: inherit; font-size: 14px;">
-                                        <option value="">-- Select Proxy IPs --</option>
+                                    <select id="proxyIPsSelect" name="proxyIPsSelect" style="width: 100%; margin-bottom: 8px; padding: 6px 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; font-family: inherit; font-size: 14px; height: 40px;">
+                                         <option value="">-- Select Proxy IPs --</option>
                                     </select>
                                     <textarea type="text" id="proxyIPs" name="proxyIPs" rows="1" placeholder="Enter Proxy IPs/Domains, one per line"></textarea>
                                 </div>
